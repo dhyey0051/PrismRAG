@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+langchain
+langchain-core
+langchain-community
+langchain-ollama
+langchain-openai
+langchain-huggingface
+transformers
+torch
+accelerate
+chromadb
+pymupdf
+python-dotenv
+pydantic
+sentence-transformers
+python-multipart
